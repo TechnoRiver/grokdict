@@ -1,6 +1,6 @@
 # GrokDict
 
-A learner-friendly English dictionary that runs in the browser with no server and no network. It has **30,399 headwords**, **32,888 senses**, and **90,472 example sentences**, covering everyday words plus university and civic vocabulary.
+A polished offline English dictionary with quality to match leading commercial dictionaries. It has **30,399 headwords**, **32,888 senses**, and **90,472 example sentences**, covering everyday words plus university and civic vocabulary.
 
 ![Serendipity open in the GrokMade Offline Dictionary](docs/preview.png)
 
