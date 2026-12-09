@@ -172,7 +172,7 @@ h1 {
   <p class="subtitle">Learner-friendly English dictionary • Fully offline • 30,000 words. A polished offline English dictionary with quality to match leading commercial dictionaries.</p>
   
   <div class="search-box">
-    <input type="text" id="search" placeholder="Start typing a word..." autocomplete="off" autofocus>
+    <input type="text" id="search" placeholder="Loading dictionary..." autocomplete="off" disabled>
     <div id="results"></div>
   </div>
   
@@ -251,6 +251,10 @@ searchInput.addEventListener('keydown', (e) => {
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.search-box')) document.getElementById('results').style.display = 'none';
 });
+searchInput.disabled = false;
+searchInput.placeholder = 'Start typing a word...';
+searchInput.focus();
+if (searchInput.value) showResults(search(searchInput.value));
 </script>
 </body>
 </html>
